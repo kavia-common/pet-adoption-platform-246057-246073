@@ -1,0 +1,4 @@
+{
+    "command": "pytest",
+    "working_directory": "/home/kavia/workspace/code-generation/pet-adoption-platform-246057-246073/pet_adoption_backend"
+}
